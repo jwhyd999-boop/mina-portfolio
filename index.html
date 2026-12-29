@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مينا منير — موشن ديزاين وإعلانات فيديو</title>
+<meta name="description" content="مينا منير: موشن ديزاينر ومنتِج فيديو في مصر. إعلانات شركات، أفلام تعريفية، ريلز، ومواقع. شغل لشركات في المواسير والفلترات والمعامل والقنوات.">
+<meta property="og:title" content="مينا منير — موشن ديزاين وإعلانات فيديو">
+<meta property="og:description" content="إعلانات، موشن جرافيك و3D، ريلز، ومواقع لشركات في مصر.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0a0a0b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0a0b'/%3E%3Cpath d='M14 44V20h7l11 13 11-13h7v24h-7V31l-11 13-11-13v13z' fill='%23e8623c'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0a0a0b;
+  --ink-2:#121214;
+  --paper:#f3eee6;
+  --muted:#a09a92;
+  --accent:#e8623c;
+  --accent-2:#f5c46b;
+  --line:rgba(243,238,230,.14);
+  --pad:clamp(18px,5vw,64px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  background:var(--ink);color:var(--paper);
+  font-family:'Tajawal',-apple-system,'Segoe UI',Tahoma,'Noto Sans Arabic',sans-serif;
+  font-weight:400;line-height:1.6;overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--accent);color:#0a0a0b}
+
+/* scroll progress */
+#bar{position:fixed;top:0;right:0;height:2px;width:0;background:var(--accent);z-index:99;transition:width .1s linear}
+
+/* nav */
+.nav{
+  position:fixed;top:0;left:0;right:0;z-index:50;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:14px var(--pad);
+  mix-blend-mode:normal;
+  transition:background .4s ease,backdrop-filter .4s ease,border-color .4s;
+  border-bottom:1px solid transparent;
+}
+.nav.solid{background:rgba(10,10,11,.82);backdrop-filter:blur(14px);border-bottom-color:var(--line)}
+.nav .mark{font-weight:900;font-size:18px;letter-spacing:-.02em}
+.nav .mark span{color:var(--accent)}
+.nav .links{display:flex;gap:clamp(14px,2vw,28px);font-size:14px;color:#cfc9c1}
+.nav .links a{position:relative;padding-bottom:2px}
+.nav .links a::after{content:"";position:absolute;right:0;bottom:0;height:1px;width:0;background:var(--accent);transition:width .3s}
+.nav .links a:hover::after{width:100%}
+.nav .cta{
+  border:1px solid var(--line);border-radius:100px;padding:8px 16px;font-size:13px;font-weight:700;
+  transition:background .3s,color .3s,border-color .3s;white-space:nowrap;
+}
+.nav .cta:hover{background:var(--accent);border-color:var(--accent);color:#0a0a0b}
+@media(max-width:620px){.nav .links{display:none}}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;isolation:isolate}
+.hero .bg{position:absolute;inset:0;z-index:-2}
+.hero .bg video{width:100%;height:100%;object-fit:cover;transform:scale(1.06);filter:saturate(.92) contrast(1.03)}
+.hero .veil{
+  position:absolute;inset:0;z-index:-1;
+  background:
+    radial-gradient(120% 80% at 70% 10%,rgba(232,98,60,.18),transparent 60%),
+    linear-gradient(to top,#0a0a0b 12%,rgba(10,10,11,.72) 45%,rgba(10,10,11,.35) 75%,rgba(10,10,11,.55) 100%);
+}
+.hero-inner{padding:0 var(--pad) clamp(34px,7vh,76px);position:relative}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.02em;color:#ded7cd;
+  border:1px solid var(--line);border-radius:100px;padding:7px 14px;background:rgba(10,10,11,.35);backdrop-filter:blur(6px);
+}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:block;animation:pulse 2.4s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.8)}}
+h1{
+  font-weight:900;line-height:.94;letter-spacing:-.035em;
+  font-size:clamp(52px,12.5vw,150px);
+  margin:18px 0 14px;
+}
+h1 .l{display:block;overflow:hidden}
+h1 .l>span{display:block;transform:translateY(105%);animation:up .95s cubic-bezier(.19,1,.22,1) forwards}
+h1 .l:nth-child(2)>span{animation-delay:.12s}
+h1 .accent{color:var(--accent)}
+@keyframes up{to{transform:translateY(0)}}
+.hero p.lead{max-width:38ch;font-size:clamp(15px,2.1vw,19px);color:#d7d1c8;margin-bottom:26px}
+.hero .en{font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-top:26px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{
+  display:inline-flex;align-items:center;gap:10px;border-radius:100px;padding:14px 24px;font-weight:800;font-size:15px;
+  background:var(--accent);color:#0a0a0b;transition:transform .25s,box-shadow .25s,background .25s;
+  box-shadow:0 10px 40px -14px rgba(232,98,60,.9);
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 16px 46px -14px rgba(232,98,60,1)}
+.btn.ghost{background:transparent;color:var(--paper);border:1px solid var(--line);box-shadow:none}
+.btn.ghost:hover{border-color:var(--paper)}
+.scroll-hint{
+  position:absolute;left:50%;bottom:16px;transform:translateX(-50%);
+  font-size:11px;letter-spacing:.22em;color:var(--muted);display:flex;flex-direction:column;align-items:center;gap:8px
+}
+.scroll-hint i{display:block;width:1px;height:34px;background:linear-gradient(var(--muted),transparent);animation:drop 1.8s infinite}
+@keyframes drop{0%{transform:scaleY(.2);transform-origin:top}60%{transform:scaleY(1);transform-origin:top}100%{opacity:0}}
+
+/* marquee */
+.marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;background:var(--ink-2);padding:14px 0}
+.marquee .track{display:flex;gap:0;width:max-content;animation:slide 28s linear infinite}
+.marquee span{font-weight:800;font-size:clamp(16px,2.4vw,22px);color:#6f6a64;padding:0 26px;white-space:nowrap;display:flex;align-items:center;gap:26px}
+.marquee span::after{content:"✳";color:var(--accent);font-size:14px}
+@keyframes slide{to{transform:translateX(50%)}}
+
+/* section shell */
+section{position:relative}
+.sec-head{padding:clamp(56px,10vh,110px) var(--pad) clamp(20px,4vh,40px);display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(30px,5.4vw,64px);font-weight:900;line-height:1;letter-spacing:-.03em}
+.sec-head h2 em{font-style:normal;color:var(--accent)}
+.sec-head p{color:var(--muted);max-width:42ch;font-size:15px}
+
+/* project */
+.project{padding:clamp(30px,5vh,56px) 0;border-top:1px solid var(--line)}
+.project .wrap{padding:0 var(--pad)}
+.p-top{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-bottom:clamp(18px,3vw,30px)}
+.p-idx{font-size:13px;color:var(--accent);font-weight:800;letter-spacing:.1em}
+.p-title{font-size:clamp(26px,4.6vw,52px);font-weight:900;line-height:1.06;letter-spacing:-.03em;margin-top:6px}
+.p-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{font-size:12.5px;color:#d3ccc3;border:1px solid var(--line);border-radius:100px;padding:5px 12px}
+.p-desc{color:#b9b2a9;max-width:46ch;font-size:15px;margin-top:14px}
+.p-link{font-size:14px;font-weight:800;color:var(--accent);display:inline-flex;align-items:center;gap:8px;margin-top:16px;border-bottom:1px solid rgba(232,98,60,.35);padding-bottom:2px}
+.p-link:hover{border-color:var(--accent)}
+
+.frames{display:grid;gap:12px}
+.frames.two{grid-template-columns:1.4fr 1fr}
+.frames.three{grid-template-columns:1fr 1fr}
+.frames.vert{grid-template-columns:1fr 1fr;max-width:720px}
+.frame{
+  position:relative;overflow:hidden;border-radius:16px;background:#151517;border:1px solid rgba(243,238,230,.08);
+  aspect-ratio:16/9;
+}
+.frame.sq{aspect-ratio:1/1}
+.frame.v{aspect-ratio:9/16}
+.frame video{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.19,1,.22,1);transform:scale(1.001)}
+.frame:hover video{transform:scale(1.045)}
+.frame .tag{position:absolute;bottom:10px;right:10px;font-size:11px;font-weight:700;background:rgba(10,10,11,.6);backdrop-filter:blur(6px);border:1px solid var(--line);border-radius:100px;padding:4px 10px;color:#e6e0d7}
+@media(max-width:760px){
+  .frames.two,.frames.three,.frames.vert{grid-template-columns:1fr}
+  .frame.v{max-width:340px;margin:0 auto}
+}
+
+/* services */
+.services{background:var(--paper);color:#141416;padding:clamp(56px,10vh,110px) 0}
+.services .wrap{padding:0 var(--pad)}
+.services h2{font-size:clamp(30px,5.4vw,64px);font-weight:900;line-height:1;letter-spacing:-.03em;margin-bottom:clamp(26px,5vw,54px)}
+.services h2 em{font-style:normal;color:#c2410c}
+.s-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(16px,2.4vw,34px)}
+@media(max-width:900px){.s-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.s-grid{grid-template-columns:1fr}}
+.s-item{border-top:2px solid #141416;padding-top:14px}
+.s-item b{display:block;font-size:12px;letter-spacing:.14em;color:#8a837a;margin-bottom:10px}
+.s-item h3{font-size:clamp(19px,2.4vw,24px);font-weight:800;margin-bottom:8px;letter-spacing:-.01em}
+.s-item p{font-size:14.5px;color:#4b463f;line-height:1.7}
+
+/* about */
+.about{padding:clamp(56px,10vh,110px) 0}
+.about .wrap{padding:0 var(--pad);display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(24px,5vw,70px);align-items:center}
+@media(max-width:820px){.about .wrap{grid-template-columns:1fr}}
+.about h2{font-size:clamp(28px,4.6vw,52px);font-weight:900;line-height:1.08;letter-spacing:-.03em}
+.about p{color:#b9b2a9;font-size:16px;margin-top:16px;max-width:48ch}
+.about .facts{display:grid;gap:14px;margin-top:26px}
+.about .fact{display:flex;gap:14px;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:12px}
+.about .fact b{color:var(--accent);font-size:13px;letter-spacing:.08em;min-width:86px}
+.about .fact span{font-size:15px;color:#d7d1c8}
+
+/* contact */
+.contact{background:var(--accent);color:#120b07;padding:clamp(56px,11vh,120px) 0}
+.contact .wrap{padding:0 var(--pad);text-align:center}
+.contact h2{font-size:clamp(34px,7vw,84px);font-weight:900;line-height:.98;letter-spacing:-.04em}
+.contact p{margin:18px auto 28px;max-width:40ch;font-size:16px;color:#3a1c0f}
+.contact .btn{background:#120b07;color:var(--paper);box-shadow:none}
+.contact .btn:hover{transform:translateY(-2px)}
+.contact .num{margin-top:22px;font-size:15px;letter-spacing:.06em;color:#3a1c0f;direction:ltr}
+
+footer{padding:28px var(--pad);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:13px;color:#7c766f;border-top:1px solid var(--line)}
+footer a:hover{color:var(--paper)}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.19,1,.22,1),transform .9s cubic-bezier(.19,1,.22,1)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.08s}.rv.d2{transition-delay:.16s}.rv.d3{transition-delay:.24s}
+@media(prefers-reduced-motion:reduce){
+  *{animation-duration:.001s!important;transition-duration:.001s!important}
+  .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+
+<nav class="nav" id="nav">
+  <a class="mark" href="#top">مينا <span>منير</span></a>
+  <div class="links">
+    <a href="#work">الشغل</a>
+    <a href="#services">الخدمات</a>
+    <a href="#about">عني</a>
+  </div>
+  <a class="cta" href="https://wa.me/201282676848" target="_blank" rel="noopener">كلمني</a>
+</nav>
+
+<header class="hero" id="top">
+  <div class="bg">
+    <video src="gtc_eid.mp4" poster="gtc_eid.jpg" autoplay muted loop playsinline preload="auto"></video>
+  </div>
+  <div class="veil"></div>
+  <div class="hero-inner">
+    <div class="eyebrow"><i></i> متاح لشغل جديد</div>
+    <h1>
+      <span class="l"><span>مينا منير</span></span>
+      <span class="l"><span class="accent">بيحرّك الشغل</span></span>
+    </h1>
+    <p class="lead">موشن ديزاين ومونتاج وإعلانات لشركات في مصر — من الفكرة والسكريبت لحد الفيديو الجاهز للنشر.</p>
+    <div class="hero-actions">
+      <a class="btn" href="#work">شوف الشغل</a>
+      <a class="btn ghost" href="https://wa.me/201282676848" target="_blank" rel="noopener">واتساب</a>
+    </div>
+    <div class="en">Mina Monir — Motion &amp; Video Design</div>
+  </div>
+  <div class="scroll-hint"><i></i>انزل</div>
+</header>
+
+<div class="marquee" aria-hidden="true">
+  <div class="track">
+    <span>إعلانات</span><span>موشن جرافيك</span><span>3D</span><span>مونتاج</span><span>ريلز</span><span>أفلام شركات</span><span>مواقع</span>
+    <span>إعلانات</span><span>موشن جرافيك</span><span>3D</span><span>مونتاج</span><span>ريلز</span><span>أفلام شركات</span><span>مواقع</span>
+  </div>
+</div>
+
+<section id="work">
+  <div class="sec-head">
+    <h2>شغل <em>مختار</em></h2>
+    <p>من إعلانات المنتجات والمشاهد السينمائية لحد أفلام الشركات والريلز.</p>
+  </div>
+
+  <!-- 01 -->
+  <article class="project">
+    <div class="wrap">
+      <div class="p-top rv">
+        <div>
+          <div class="p-idx">01</div>
+          <h3 class="p-title">إعلانات منتجات GM</h3>
+          <div class="p-meta">
+            <span class="chip">الفتح للتوريدات</span>
+            <span class="chip">مواسير ولوازم صحية</span>
+            <span class="chip">3D · تصوير · موشن</span>
+          </div>
+          <p class="p-desc">سلسلة إعلانات لمنتجات المواسير واللوازم: مشاهد حقيقية، وشخصية 3D، وموشن بيربط المنتج بالمشكلة اللي بيحلها في البيت.</p>
+        </div>
+      </div>
+      <div class="frames two">
+        <div class="frame rv"><video src="gm_ppr.mp4" poster="gm_ppr.jpg" muted loop playsinline preload="none"></video><span class="tag">PP-R</span></div>
+        <div class="frame rv d1"><video src="fath_return.mp4" poster="fath_return.jpg" muted loop playsinline preload="none"></video><span class="tag">فيلم المنتج</span></div>
+        <div class="frame rv d2"><video src="gm_box.mp4" poster="gm_box.jpg" muted loop playsinline preload="none"></video><span class="tag">3D</span></div>
+      </div>
+    </div>
+  </article>
+
+  <!-- 02 -->
+  <article class="project">
+    <div class="wrap">
+      <div class="p-top rv">
+        <div>
+          <div class="p-idx">02</div>
+          <h3 class="p-title">GTC — فلتر المياه والصيانة</h3>
+          <div class="p-meta">
+            <span class="chip">GTC GROUP</span>
+            <span class="chip">إعلانات خدمة</span>
+            <span class="chip">موشن + رقم الخدمة</span>
+          </div>
+          <p class="p-desc">إعلانات للصيانة والفلتر: مشاهد تمثيلية مع موشن، ورسالة واحدة واضحة في آخر كل إعلان — رقم الخدمة.</p>
+        </div>
+        <a class="p-link" href="https://gtc-group.surge.sh" target="_blank" rel="noopener">موقع الشركة ↗</a>
+      </div>
+      <div class="frames two">
+        <div class="frame rv"><video src="gtc_eid.mp4" poster="gtc_eid.jpg" muted loop playsinline preload="none"></video><span class="tag">إعلان موسمي</span></div>
+        <div class="frame sq rv d1"><video src="gtc_service.mp4" poster="gtc_service.jpg" muted loop playsinline preload="none"></video><span class="tag">الصيانة</span></div>
+      </div>
+    </div>
+  </article>
+
+  <!-- 03 -->
+  <article class="project">
+    <div class="wrap">
+      <div class="p-top rv">
+        <div>
+          <div class="p-idx">03</div>
+          <h3 class="p-title">كلينك لاب — موقع وإعلان</h3>
+          <div class="p-meta">
+            <span class="chip">معمل تحاليل</span>
+            <span class="chip">موقع + لوحة تحكم</span>
+            <span class="chip">إعلان ٦٦ ثانية</span>
+          </div>
+          <p class="p-desc">موقع كامل للمعمل مع لوحة تحكم للمدير، وإعلان عمودي بيشرح الموقع في ٦٦ ثانية بصوت مصري.</p>
+        </div>
+        <a class="p-link" href="https://clinic-lab-eg.web.app" target="_blank" rel="noopener">الموقع ↗</a>
+      </div>
+      <div class="frames vert">
+        <div class="frame v rv"><video src="clinic.mp4" poster="clinic.jpg" muted loop playsinline preload="none"></video><span class="tag">9:16</span></div>
+      </div>
+    </div>
+  </article>
+
+  <!-- 04 -->
+  <article class="project">
+    <div class="wrap">
+      <div class="p-top rv">
+        <div>
+          <div class="p-idx">04</div>
+          <h3 class="p-title">ريلز وكابشن كلمة بكلمة</h3>
+          <div class="p-meta">
+            <span class="chip">قنوات محتوى</span>
+            <span class="chip">ريلز عمودية</span>
+            <span class="chip">كابشن متزامن</span>
+          </div>
+          <p class="p-desc">ريلز بتقطيع على الإيقاع وكابشن بيظهر مع كل كلمة بتتقال — للناس اللي بتتفرج من غير صوت.</p>
+        </div>
+      </div>
+      <div class="frames vert">
+        <div class="frame v rv"><video src="reels1.mp4" poster="reels1.jpg" muted loop playsinline preload="none"></video><span class="tag">ريل</span></div>
+      </div>
+    </div>
+  </article>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <h2>بشتغل <em>إيه</em></h2>
+    <div class="s-grid">
+      <div class="s-item rv"><b>01</b><h3>إعلانات فيديو</h3><p>فكرة وسكريبت وتنفيذ ومونتاج — إعلان جاهز للنشر على فيسبوك ويوتيوب.</p></div>
+      <div class="s-item rv d1"><b>02</b><h3>موشن و3D</h3><p>شرح منتج، عناوين متحركة، ومشاهد 3D بالمنتج نفسه مش صور ثابتة.</p></div>
+      <div class="s-item rv d2"><b>03</b><h3>ريلز وسوشيال</h3><p>ريلز عمودية بكابشن متزامن مع الصوت وتقطيع سريع على الإيقاع.</p></div>
+      <div class="s-item rv d3"><b>04</b><h3>مواقع للشركات</h3><p>موقع سريع على الموبايل، ولو محتاج لوحة تحكم تعدل بيها بنفسك.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div>
+      <h2>مينا منير<br>موشن ديزاينر ومنتِج فيديو</h2>
+      <p>بشتغل مع شركات في مصر على إعلانات المنتجات، أفلام الشركات، والريلز. وبابني مواقع للشركات اللي عايزة الموقع يمشي مع الإعلان، مش يبقى حاجة لوحده.</p>
+      <div class="facts">
+        <div class="fact"><b>الشغل</b><span>إعلانات · أفلام تعريفية · ريلز · مواقع</span></div>
+        <div class="fact"><b>الأدوات</b><span>موشن جرافيك · 3D · مونتاج · صوت</span></div>
+        <div class="fact"><b>المكان</b><span>مصر — بشتغل مع أي مكان</span></div>
+      </div>
+    </div>
+    <div class="frames">
+      <div class="frame rv"><video src="gm_box.mp4" poster="gm_box.jpg" muted loop playsinline preload="none"></video></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>عندك شغل؟<br>خلينا نتكلم.</h2>
+    <p>ابعتلي فكرة المشروع أو المنتج، وأنا أرد عليك بالسكريبت والمدة والسعر.</p>
+    <a class="btn" href="https://wa.me/201282676848" target="_blank" rel="noopener">واتساب — 01282676848</a>
+    <div class="num">+20 128 267 6848</div>
+  </div>
+</section>
+
+<footer>
+  <span>© ٢٠٢٦ مينا منير</span>
+  <span>موشن ديزاين وإعلانات — مصر</span>
+</footer>
+
+<script>
+(function(){
+  var bar=document.getElementById('bar'),nav=document.getElementById('nav');
+  function onScroll(){
+    var h=document.documentElement, max=h.scrollHeight-h.clientHeight;
+    bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';
+    nav.classList.toggle('solid', h.scrollTop>40);
+  }
+  addEventListener('scroll',onScroll,{passive:true}); onScroll();
+
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  },{threshold:.14,rootMargin:'0px 0px -8% 0px'});
+  document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+
+  var vids=document.querySelectorAll('video');
+  var vio=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      var v=e.target;
+      if(e.isIntersecting){ if(v.preload==='none'){v.preload='auto'} var p=v.play(); if(p&&p.catch){p.catch(function(){})} }
+      else { v.pause(); }
+    });
+  },{threshold:.2});
+  vids.forEach(function(v){ vio.observe(v); });
+  document.addEventListener('visibilitychange',function(){
+    vids.forEach(function(v){ if(document.hidden) v.pause(); });
+  });
+})();
+</script>
+</body>
+</html>
